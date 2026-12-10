@@ -42,12 +42,12 @@ test("repository guidance preserves privacy and release boundaries", () => {
 });
 
 test("README identifies the project author and studio", () => {
-  assert.match(readme, /## Author/);
-  assert.match(readme, /Sudarshan Chaudhari/);
+  assert.match(readme, /## About/);
+  assert.match(readme, /Sudarshan (Kishor )?Chaudhari/);
   assert.match(readme, /SudarshanTechLabs/);
   assert.match(readme, /Bangkok, Thailand/);
   assert.match(readme, /github\.com\/SUDARSHANCHAUDHARI/);
-  assert.match(readme, /sudarshantechlabs@gmail\.com/);
+  assert.match(readme, /sunny\.sudarshan@gmail\.com/);
 });
 
 test("toolchain metadata is explicit and remains dependency-free", () => {
